@@ -33,10 +33,3 @@ Everyone who is in SCX or X Wallet right now, what they are playing, and a **SCX
 
 Lost your PC or shared the key by mistake? Make a new key in SCX — every linked wallet gets logged out.
 
-## 🛠 Build it yourself
-Needs [Node.js](https://nodejs.org). Double-click **build.bat** (or `npm install` → `npm run build`). The `.exe` files appear in `dist/`.
-
-## 🗄️ Server
-X Wallet uses the same Supabase as SCX. Run **supabase-xwallet.sql** once in *Supabase → SQL Editor* (after the SCX files).
-
-<p align="center"><sub>Made with 🧡 by <b>W1CKIX</b> · Not affiliated with SoundCloud.</sub></p>
